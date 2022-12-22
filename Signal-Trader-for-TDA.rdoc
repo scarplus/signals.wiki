@@ -1,0 +1,27 @@
+Signal Trader for TDA
+
+Disclaimer: This is a non production ready software mimicking casino like random clicks leading to real life financial losses or gains if lucky, but it's fun to try it if you want to risk it. Use this software only if you understand the risk of trading with real money using a bot and random data set and only you - the user is responsible for your losses or gains if any.
+
+High Level description of this fun project/game and software.
+
+
+
+1. Download the software on a Windows computer where you plan to run it.
+2. It has two editable files. a)config.ini b)secret.ini
+    1. Config.ini needs to be edited as per your trading need,
+        1. You can run it DEBUG mode to simply run the software and see what it does, without actually placing trade. It generates a log file you can read to understand what (trade) it tries to do.
+        2. This software can use a google drive file or a local file. Must be specified in this config file. Also If you like to trade in any symphony, it must be listed in this file. So it will only trade by cross referencing the shared sheet/local file against this config file symfs list. Also you can specify if any symphony needed to be given 2x weightage or .5 weightage or any such proportion.
+        3. You can specify what account balance to use, and how much percentage of that balance. Or you can specify a fixed amount for it to use for trade.
+    2. Secrets file is used for 1 time set up (may need to be set again in 6 months), but it has information like your account number, api keys ( breaker token). You can also add the refresh token to allow it to pull the bearer token again after 6 months automatically. 
+3. You can run the exe file manually and if tested ok and behaves as expected, you can set it up to schedule it on task manager to run it daily( weekly option on windows task manager, uncheck saturday sunday)
+4. What it does-
+    3. Read the config file.
+    4. Gets and sets the amount available to trade.
+    5. Downloads the signal file if configured for google drive file, else will use the local file and loads up in memory. Let's call it the signal file.
+    6. If formatting is as per the regular signal file, it will cross check the signal file symphs against the symphs listed in config file and remove the symhs that we have not configured to use.
+    7. Then it will update the symfs allocations based on allocation in the signal file if specified for any symph. 
+    8. Next it will generate an aggregated list of tickers and sum of their allocations irrespective of symphs.Sum of allocations is added to get a final sum and that is normalized against the amount available to trade. Each ticker is now having an allocation amount based on its allocation unit and the total amount to trade. Using the ticker price, we get the counts for each ticker. Each count is given a ceiling value for the next integer. So even if the count for any ticker is 0.2 it will be given 1 count. Lets call these counts as new holdings. Tda does not allow fractional trading.
+    9. Then it gets the current holdings list from the trading account and It will compare existing holdings to new holdings. Newholdings-Existing holdings will give either a positive number or negative number. Positive numbers will lead to a ticker having a buy order, negative numbers will lead to a sell order for that ticker.
+    10. Stocks like BIL and SGOV will not be bought but will get their allocation as per symphony allocations.So equivalent amount will remain as cash. Also there is a config file setting to check and cancel inverse trades, so if you have to buy 100$ worth TQQQ and $100 worth SQQQ, the inverse check setting will cancel these opposing trades and place a $200 allocation in BIL.
+    11. Logfile showing response code 200 would imply order was sent successfully.
+    12. The orders are market orders.
