@@ -1,0 +1,8 @@
+1. download the file from link
+2. Save in C drive.
+3. winrar software is required to decompress the file.
+4. Right click on file and select "extract here" option.
+5. Once extracted, tdTrader folder will be created. Open folder and edit the config.ini and tdsecrets.ini as per your requirements/use case. There is similarly named sample file which gives examples on format.
+6. tdTrade.exe - Shortcut can be double clicked to run the program. Your antivirus may alert on outgoing traffic or anything. Choose "Allow always" if any such option provided to allow traffic outside/inside. This is only a recommendation, final decison should be made by user based on their due diligence. This is a very simple program, only outgoing connections will be to/for: a)google/fetch google drive file  b)tda/place trade or get account details.
+7. If window close immediately, you open a command prompt window and drag the shortcut of line #6 to command prompt window to run on a terminal and see output/logs.
+8. schedule the file on windows task scheduler app as needed.
