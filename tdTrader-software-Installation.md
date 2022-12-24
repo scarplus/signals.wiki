@@ -1,4 +1,4 @@
-1. download the file from link [tdTrader](https://drive.google.com/file/d/1xyUe5lHoYhz2-dcGA-twYtx4kncleLHK/view?usp=drivesdk)
+1. download the file from link [tdTrader](https://drive.google.com/file/d/1NPndKKfrI7_MZiaFtnewDpZfktUMYOe6/view?usp=drivesdk)
 2. Save in C drive.
 3. winrar software is required to decompress the file.
 4. Right click on file and select "extract here" option.
