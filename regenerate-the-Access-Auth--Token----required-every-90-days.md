@@ -1,6 +1,6 @@
 
 
-command on a python terminal, it may require to install 
+command on a python terminal, it may require to install tda-api and 
 download tda-generate-token.py from https://github.com/alexgolec/tda-api/blob/master/bin/tda-generate-token.py [Thanks Alex]
 
 `pip install tda-api`
