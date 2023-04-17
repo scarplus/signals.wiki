@@ -1,0 +1,25 @@
+alpTrader
+
+Very similar to [Signal Trader for TDA](https://github.com/scarplus/signals/wiki/Signal-Trader-for-TDA), alpTrader can be used to place trades in a paper trading account on the Alpaca (https://app.alpaca.markets/ ) platform. An alpaca paper trade or regular trade account will be needed. Then create API KEY and SECRET KEY from the api page (https://alpaca.markets/docs/trading/getting_started/ ). API and SECRET KEY needs to be added in the file named alpsecrets.ini while doing the configuration.  It will use an input file that will be a list of trades to be placed and a config file to cross reference the input file. 
+Input file can be the signals file (as per https://github.com/scarplus/signals ) or any other similar formatted file. It can be a local file or a google drive file. It needs to be specified in the config.ini file included in the zip file. SIGNALFILETYPE can be set to local or googledrive and SIGNALFILEGID will be used to get googledrive file url-id and SIGNALFILEPATH will be used in case a local file is needed instead of google drive.
+
+All other parameters are self explanatory. While alpTrader is run for the first time,depending on system firewall/antivirus a pop up may display asking for permission for outbound traffic to alpaca-api url which is required, please review and take appropriate action. Suggested action would be allow always as it is needed to establish connection with alpaca servers for placing trades. Additional outbound traffic may be to google drive servers for downloading signals file if google drive option is used.
+
+
+Installation Instructions:
+Windows:
+* Download/unzip in C drive https://drive.google.com/file/d/1GS5z9uqItGVt4d5vR0a6luEEAV_QVuFX/view?usp=sharing
+* Create a shortcut in the unzipped- alpTrader folder. This shortcut must point to C:\alpTrader\alpTrade\alpTrade.exe
+* Review config.ini file and update accordingly. Brief descriptions are placed in commented lines for most of the parameters in the config.ini file.
+* Update alpsecrets.ini with your API and SECRET Key.
+* Open a command prompt window and drag the shortcut in it to run. Hit enter to launch the command.
+
+MacOS:
+* Download https://drive.google.com/file/d/1nz6fR5N72AczhreRp0ZVFC3UfszjnLI-/view?usp=sharing
+* Unzip the file
+* Create a shortcut alpTrader pointing to alpTrade/alpTrader
+*  alpTrader -> alpTrade/alpTrader
+* Review and update config.ini file and alpsecrets.ini
+* Run alpTrader 
+
+
