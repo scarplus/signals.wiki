@@ -17,11 +17,10 @@ Windows:
 MacOS:
 * Download https://drive.google.com/file/d/1nz6fR5N72AczhreRp0ZVFC3UfszjnLI-/view?usp=sharing
 * Unzip the file
-* Create a shortcut alpTrader pointing to alpTrade/alpTrader. below is the command to create shortcut
-   
-ln -s alpTrade/alpTrader alpTrader  
-   it will look like this alpTrader -> alpTrade/alpTrader
+* alpTrader in main folder is a shortcut pointing to alpTrade/alpTrader.   
+
+  it will look like this alpTrader -> alpTrade/alpTrader
 * Review and update config.ini file and alpsecrets.ini
-* Run alpTrader 
+* Run the shortcut or directly alpTrade/alpTrader.. ( run must be from main folder that has config.ini file)
 
 
