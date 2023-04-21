@@ -18,8 +18,8 @@ Windows:
 
 MacOS:
 * Download https://drive.google.com/file/d/1nz6fR5N72AczhreRp0ZVFC3UfszjnLI-/view?usp=sharing
-* Unzip the file
-* alpTrader in main folder is a shortcut pointing to alpTrade/alpTrader.   
+* Unzip the file. Main folder is the one where stokinverse.txt, config.ini and aplsecrets.ini files.
+* alpTrader in main folder is a shortcut pointing to alpTrade/alpTrader. It may have broken in zip-unzip process. So it is recommended to delete it and recreate the shortcut. so, delete it and create a shortcut/link that would look as below. Command within in double quotes "ln -s alpTrade/alpTrader ." should work if run while you are in main folder.
 
   it will look like this alpTrader -> alpTrade/alpTrader
 * Review and update config.ini file and alpsecrets.ini
