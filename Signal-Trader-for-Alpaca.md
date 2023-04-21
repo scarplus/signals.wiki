@@ -13,6 +13,8 @@ Windows:
 * Review config.ini file and update accordingly. Brief descriptions are placed in commented lines for most of the parameters in the config.ini file.
 * Update alpsecrets.ini with your API and SECRET Key.
 * Open a command prompt window and drag the shortcut in it to run. Hit enter to launch the command.
+* Once you have tested, you can put this shortcut (path to shortcut) in a text file, and rename the text file anything, eg "alpTrader_scheduler.cmd" with extension .cmd ( it should be not .txt). this new file must reside in same folder where config.ini file is. This file can now be used in windows schedulers. (we cannot directly add the shortcut in windows scheduler, that is why we created this extra .cmd file which can be used in scheudler.)
+
 
 MacOS:
 * Download https://drive.google.com/file/d/1nz6fR5N72AczhreRp0ZVFC3UfszjnLI-/view?usp=sharing
