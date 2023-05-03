@@ -8,7 +8,7 @@ All other parameters are self explanatory. While alpTrader is run for the first 
 
 Installation Instructions:
 Windows:
-* Download/unzip in C drive https://drive.google.com/file/d/1GS5z9uqItGVt4d5vR0a6luEEAV_QVuFX/view?usp=sharing
+* Download/unzip in C drive https://drive.google.com/file/d/1EZbMTPLhUZBzXZll80-_cYPJJ9xk_Hl1/view?usp=sharing [This is version 2 has extra parameter added in secrets file ]
 * Create a shortcut in the unzipped- alpTrader folder. This shortcut must point to C:\alpTrader\alpTrade\alpTrade.exe
 * Review config.ini file and update accordingly. Brief descriptions are placed in commented lines for most of the parameters in the config.ini file.
 * Update alpsecrets.ini with your API and SECRET Key.
