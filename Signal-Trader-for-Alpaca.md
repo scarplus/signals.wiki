@@ -17,12 +17,13 @@ Windows:
 
 
 MacOS:
-* Download https://drive.google.com/file/d/1nz6fR5N72AczhreRp0ZVFC3UfszjnLI-/view?usp=sharing
+* Download https://drive.google.com/file/d/18ilptw5NFbYzudFNzx9SjqRpLRZTOXPH/view?usp=share_link [This is version 2 has extra parameter added in secrets file, PAPER_TRADE=True or False ]
 * Unzip the file. Main folder is the one where stokinverse.txt, config.ini and aplsecrets.ini files.
-* alpTrader in main folder is a shortcut pointing to alpTrade/alpTrader. It may have broken in zip-unzip process. So it is recommended to delete it and recreate the shortcut. so, delete it and create a shortcut/link that would look as below. Command within in double quotes "ln -s alpTrade/alpTrader ." should work if run while you are in main folder.
+* alpTrade is main folder and has main executable by same name underneath it. If needed create a shortcut/link that would look as below. Command within in double quotes "ln -s alpTrade/alpTrade ." should work if run while you are in main folder.
 
-  it will look like this alpTrader -> alpTrade/alpTrader
+  it will look like this alpTrade -> alpTrade/alpTrade
 * Review and update config.ini file and alpsecrets.ini
-* Run the shortcut or directly alpTrade/alpTrader.. ( run must be from main folder that has config.ini file)
+* Run the shortcut or directly alpTrade/alpTrade.. ( run must be from main folder that has config.ini file)
+* To run it using a schedule. You can create a script file in the main folder. 1st line should be cd to the main folder, 2nd line would be the command here it will be alpTrade/alpTrade
 
 
