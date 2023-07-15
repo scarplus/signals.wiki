@@ -26,4 +26,4 @@ MacOS:
 * Run the shortcut or directly alpTrade/alpTrade.. ( run must be from main folder that has config.ini file)
 * To run it using a schedule. You can create a script file in the main folder. 1st line should be cd to the main folder, 2nd line would be the command here it will be alpTrade/alpTrade
 
-
+[version3](https://drive.google.com/file/d/11AkcztQZceHPZ-et6kyy2MB2ZE_AEfqP/view?usp=sharing)
