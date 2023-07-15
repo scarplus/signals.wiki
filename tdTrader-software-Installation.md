@@ -1,6 +1,7 @@
 1. download the file from link [tdTraderV2](https://drive.google.com/file/d/1NPndKKfrI7_MZiaFtnewDpZfktUMYOe6/view?usp=drivesdk)
 [tdTraderV4](https://drive.google.com/file/d/1yP4OGc8-mKDX8Y9HC63TfmY9kbG56nph/view?usp=share_link) [tdTraderV5](https://drive.google.com/file/d/1oMemWnXZq4dTICx6DnS6-vUdIDQlyDe2/view?usp=sharing)
-latest v7 [latest tdTraderV7](https://drive.google.com/file/d/1Ogl9w7YQsbXL_E2gWK3wS8untVuwtDwx/view?usp=sharing)
+
+7/15/2023 [tdTraderV7](https://drive.google.com/file/d/1Ogl9w7YQsbXL_E2gWK3wS8untVuwtDwx/view?usp=sharing)
 2. Save in C drive.
 3. winrar software is required to decompress the file.
 4. Right click on file and select "extract here" option.
