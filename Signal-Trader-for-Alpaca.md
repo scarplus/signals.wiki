@@ -23,9 +23,12 @@ https://drive.google.com/file/d/1UniUQwG8nPDdhoSCHJ-8YqL-WYWiFMFN/view?usp=drive
 
 https://drive.google.com/file/d/18ilptw5NFbYzudFNzx9SjqRpLRZTOXPH/view?usp=share_link [This is version 2 has extra parameter added in secrets file, PAPER_TRADE=True or False ]
 * Unzip the file. Main folder is the one where stokinverse.txt, config.ini and aplsecrets.ini files.
-* alpTrade is main folder and has main executable by same name underneath it. If needed create a shortcut/link that would look as below. Command within in double quotes "ln -s alpTrade/alpTrade ." should work if run while you are in main folder.
-
-  it will look like this alpTrade -> alpTrade/alpTrade
+* alpTrade is main folder and has main executable by same name underneath it.below is the command need to run 
+alpTrade/alpTrade
+* macOS can throw some alert saying software not verified, you can disable it by running the below command and entering your password
+sudo spctl --master-disable
+* after running above command and setting up config.ini, retry the below command. you must be in folder that can see alpTrade directory and under it many files and one of which will be executable alpTrade.
+alpTrade/alpTrade
 * Review and update config.ini file and alpsecrets.ini
 * Run the shortcut or directly alpTrade/alpTrade.. ( run must be from main folder that has config.ini file)
 * To run it using a schedule. You can create a script file in the main folder. 1st line should be cd to the main folder, 2nd line would be the command here it will be alpTrade/alpTrade
