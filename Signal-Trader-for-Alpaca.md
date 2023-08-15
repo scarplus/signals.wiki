@@ -17,7 +17,11 @@ Windows:
 
 
 MacOS:
-* Download https://drive.google.com/file/d/18ilptw5NFbYzudFNzx9SjqRpLRZTOXPH/view?usp=share_link [This is version 2 has extra parameter added in secrets file, PAPER_TRADE=True or False ]
+* Download 
+
+https://drive.google.com/file/d/1UniUQwG8nPDdhoSCHJ-8YqL-WYWiFMFN/view?usp=drivesdk [version v5, date 8/15/23]
+
+https://drive.google.com/file/d/18ilptw5NFbYzudFNzx9SjqRpLRZTOXPH/view?usp=share_link [This is version 2 has extra parameter added in secrets file, PAPER_TRADE=True or False ]
 * Unzip the file. Main folder is the one where stokinverse.txt, config.ini and aplsecrets.ini files.
 * alpTrade is main folder and has main executable by same name underneath it. If needed create a shortcut/link that would look as below. Command within in double quotes "ln -s alpTrade/alpTrade ." should work if run while you are in main folder.
 
