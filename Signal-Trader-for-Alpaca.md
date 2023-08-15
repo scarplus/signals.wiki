@@ -19,7 +19,7 @@ Windows:
 MacOS:
 * Download 
 
-https://drive.google.com/file/d/1YclZWR6DBTFl5SbdZr8T7n-hl29bzN-e/view?usp=sharing [version v6, date 8/15/23]
+https://drive.google.com/file/d/1UniUQwG8nPDdhoSCHJ-8YqL-WYWiFMFN/view?usp=drive_linkg [version v5, date 8/15/23]
 
 https://drive.google.com/file/d/18ilptw5NFbYzudFNzx9SjqRpLRZTOXPH/view?usp=share_link [This is version 2 has extra parameter added in secrets file, PAPER_TRADE=True or False ]
 * Unzip the file. Main folder is the one where stokinverse.txt, config.ini and aplsecrets.ini files.
