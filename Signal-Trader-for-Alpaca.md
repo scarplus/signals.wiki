@@ -34,3 +34,5 @@ alpTrade/alpTrade
 * To run it using a schedule. You can create a script file in the main folder. 1st line should be cd to the main folder, 2nd line would be the command here it will be alpTrade/alpTrade
 
 [version3](https://drive.google.com/file/d/11AkcztQZceHPZ-et6kyy2MB2ZE_AEfqP/view?usp=sharing)
+
+[version7] (https://drive.google.com/file/d/1nH8e3U_C3VELiTdbT9DW2QE3vmD1U8IF/view?usp=sharing) 10/01/2023
