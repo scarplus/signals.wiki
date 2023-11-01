@@ -36,3 +36,5 @@ alpTrade/alpTrade
 [version3](https://drive.google.com/file/d/11AkcztQZceHPZ-et6kyy2MB2ZE_AEfqP/view?usp=sharing)
 
 [windows version v7](https://drive.google.com/file/d/1nH8e3U_C3VELiTdbT9DW2QE3vmD1U8IF/view?usp=sharing) 10/01/2023 : This version, fixes some bugs, adds feature to substitute tickers based on a text file for wash sale and other requirements like use available tickers in country where certain symf tickers are not available, also extended_logging flag will allow to reduce unnecessary logging. Changes requires actual executables updated and few new params added at bottom of config file.
+
+[windows version v9](https://drive.google.com/file/d/1xXAFi0S5jLeyW8mKlNAtJ_pZLOnwLexK/view?usp=sharing)  11/1/2023 : This version is same as above v7 but with a hotfix on yahoo api call.
