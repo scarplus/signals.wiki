@@ -5,6 +5,8 @@
 
 11/1/2023 [tdTrader v9](https://drive.google.com/file/d/1FK-9S8SYV9keGnXr3hH6egr20o63NEMj/view?usp=sharing)
 
+1/14/2024 [tdTrader v10](https://drive.google.com/file/d/1RC6aXzDcviDQAozgxWqufZgH9GmOnqHV/view?usp=sharing)  
+
 2. Save in C drive.
 3. winrar software is required to decompress the file.
 4. Right click on file and select "extract here" option.
